@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Pomodoro Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Smart Pomodoro Planner</h1>
+      <button id="themeToggle">Змінити тему</button>
+    </header>
+
+    <main class="dashboard">
+      <section class="timer-card">
+        <h2>Таймер</h2>
+
+        <div class="mode-switch">
+          <button class="mode-btn active" data-mode="work">Робота</button>
+          <button class="mode-btn" data-mode="shortBreak">Коротка перерва</button>
+          <button class="mode-btn" data-mode="longBreak">Довга перерва</button>
+        </div>
+
+        <div id="timerDisplay">25:00</div>
+
+        <div class="timer-buttons">
+          <button id="startBtn">Старт</button>
+          <button id="pauseBtn">Пауза</button>
+          <button id="resetBtn">Скинути</button>
+        </div>
+
+        <div class="session-info">
+          <p>Активна задача: <span id="activeTaskName">Немає</span></p>
+          <p>Завершено помодоро: <span id="pomodoroCount">0</span></p>
+        </div>
+      </section>
+
+      <section class="tasks-card">
+        <h2>Задачі</h2>
+
+        <div class="task-form">
+          <input type="text" id="taskInput" placeholder="Введіть нову задачу" />
+          <button id="addTaskBtn">Додати</button>
+        </div>
+
+        <ul id="taskList"></ul>
+      </section>
+
+      <section class="stats-card">
+        <h2>Статистика</h2>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-title">Усього задач</span>
+            <span class="stat-value" id="totalTasks">0</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-title">Виконано задач</span>
+            <span class="stat-value" id="completedTasks">0</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-title">Помодоро сьогодні</span>
+            <span class="stat-value" id="todayPomodoros">0</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
